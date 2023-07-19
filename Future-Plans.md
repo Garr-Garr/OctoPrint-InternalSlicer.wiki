@@ -1,5 +1,3 @@
-# Future plans
-
 - [ ] More adjustable profile settings
 - [ ] Setup wizard that helps explain extracting and importing PrusaSlicer profiles
 - [ ] Update Docker container for future development support
