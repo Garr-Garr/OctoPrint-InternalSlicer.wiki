@@ -1,5 +1,3 @@
-# Offline Installation Instructions
-
 ### Step 1: Download the following zip file to a device with internet connection
 
 > https://github.com/Garr-R/OctoPrint-Slicer/archive/refs/heads/offline.zip
