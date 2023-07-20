@@ -4,7 +4,7 @@
 
 https://www.prusa3d.com/page/prusaslicer_424/
 
-#### [(Here is a guide on how to select your machine's printer if you've never used PrusaSlicer before)](https://help.prusa3d.com/article/configuration-wizard_1754)
+[(Here is a guide on how to select your machine's printer if you've never used PrusaSlicer before)](https://help.prusa3d.com/article/configuration-wizard_1754)
 
 * Select the print, filament, and printer profile you'd like to use with the OctoPrint-Slicer
 
@@ -27,7 +27,7 @@ https://www.prusa3d.com/page/prusaslicer_424/
 
 ### Done!
 
-#### If you haven't already downloaded/extracted PrusaSlicer to your Raspberry Pi, here is a link to those instructions:
+**If you haven't already downloaded/extracted PrusaSlicer to your Raspberry Pi, here is a link to those instructions:**
 
 https://github.com/Garr-R/OctoPrint-Slicer/wiki/Downloading-PrusaSlicer-to-OctoPrint
 
