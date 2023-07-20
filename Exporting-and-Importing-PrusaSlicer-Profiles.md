@@ -8,11 +8,12 @@ https://www.prusa3d.com/page/prusaslicer_424/
 
 * Select the print, filament, and printer profile you'd like to use with the OctoPrint-Slicer
 
-<img src="/docs/tutorial_1.png" width="600">
+
+<img src="https://raw.githubusercontent.com/Garr-R/OctoPrint-Slicer/master/docs/tutorial_1.png" width="600">
 
 * Open the "File" menu -> Export -> Export Config
 
-<img src="/docs/tutorial_2.png" width="600">
+<img src="https://raw.githubusercontent.com/Garr-R/OctoPrint-Slicer/master/docs/tutorial_2.png" width="600">
 
 * Rename and save the config.ini file somewhere on your computer
 
@@ -20,7 +21,7 @@ https://www.prusa3d.com/page/prusaslicer_424/
 
 * Open the OctoPrint Settings menu -> Slicer tab
 
-<img src="/docs/tutorial_3.png" width="600">
+<img src="https://raw.githubusercontent.com/Garr-R/OctoPrint-Slicer/master/docs/tutorial_3.png" width="600">
 
 * Select the "Import Profile" button and then select the newly exported .ini file
 
