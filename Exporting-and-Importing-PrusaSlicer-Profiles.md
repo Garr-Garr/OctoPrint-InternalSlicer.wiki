@@ -1,3 +1,11 @@
+# MakerGear Users:
+For your convenience I've already exported a bunch of profiles that you can download and then import into the slicer:
+> https://drive.google.com/drive/folders/1clAeH3LzR5lxdnGdyDZRZJehGiZ66EIs
+
+
+***
+
+
 ### Step 1: Exporting your printer's PrusaSlicer profile
 
 * Download PrusaSlicer from the link below if you don't already have it installed:
