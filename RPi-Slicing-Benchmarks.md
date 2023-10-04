@@ -25,3 +25,7 @@ N/a
 Model scale reference photo: 
 
 ![image](https://github.com/Garr-R/OctoPrint-InternalSlicer/assets/52166834/ea6f501d-81a3-4f45-9b5d-1e69524f3a16)
+
+The Pi should be around 50c before performing a benchmark. Use the following command to determine temperature before benchmark:
+
+`vcgencmd measure_temp`
