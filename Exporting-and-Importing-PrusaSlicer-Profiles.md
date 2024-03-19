@@ -1,8 +1,8 @@
 # MakerGear Users:
-For your convenience I've already exported a bunch of profiles that you can download and then import into the slicer:
+For your convenience I've already exported a bunch of M3 profiles that you can download and then import into the slicer:
 > https://drive.google.com/drive/folders/1clAeH3LzR5lxdnGdyDZRZJehGiZ66EIs
 
-
+Please note: M3-SE profiles can also be used for the M3-ID printer, it'll just slice the part(s) for Tool_0.
 ***
 
 
