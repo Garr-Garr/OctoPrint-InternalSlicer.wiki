@@ -37,5 +37,5 @@ https://www.prusa3d.com/page/prusaslicer_424/
 
 **If you haven't already downloaded/extracted PrusaSlicer to your Raspberry Pi, here is a link to those instructions:**
 
-https://github.com/Garr-R/OctoPrint-Slicer/wiki/Downloading-PrusaSlicer-to-OctoPrint
+https://github.com/Garr-R/OctoPrint-InternalSlicer/wiki/Downloading-PrusaSlicer-to-OctoPrint
 
